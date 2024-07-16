@@ -1,1 +1,1 @@
-Ого, вики OneConnect где будет только инстраукция к API OneConnect!
+Ого, вики OneConnect где будет только инстраукция к [API OneConnect](https://github.com/BlopSoft/OneCT/wiki/API)!
