@@ -4,7 +4,7 @@
 
 Чтобы использовать API OneConnect то нужно на URL <code>{Инстанс OneConnect}/api/{Любое доступное действие}.php</code> выполнить GET или POST запрос где надо в <code>method</code> добавить метод который вам нужен, внизу будут описаны все методы которые есть в OneConnect. API возвращает все результаты в JSON формате
 
-Пример запроса: <code>http://onect.rf.gd/api/user.php?method=getuser&id=1,4,8</code>
+Пример запроса: <code>http://newct.winphoneworld.ru/api/user.php?method=getuser&id=1,4,8</code>
 
 # account
 
@@ -12,6 +12,8 @@
 <code>email</code> -- email почта от аккаунта
 
 <code>pass</code> -- пароль от аккаунта
+
+<code>code</code> -- 2fa код (Если он включен в аккаунте)
 
 Возвращает токен аккаунта который потом будет нужен почти во всех функциях 
 
