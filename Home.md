@@ -1,1 +1,0 @@
-Ого, вики OneConnect где будет только инструкция к [API OneCt](https://github.com/BlopSoft/OneCT/wiki/API)!
